@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách quyền riêng tư · Ghidi</title>
+<meta name="claude:search" content="Chính sách quyền riêng tư của app Ghidi, app ghi lịch trình và chi tiêu chuyến đi. Trang văn bản trắng đen, chia mục: dữ liệu thu thập, mục đích, nơi lưu, bên xử lý, thời gian lưu, quyền của người dùng, cách xoá tài khoản. Giống một bản điều khoản hay privacy policy của app di động.">
+<meta name="robots" content="index">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: văn bản pháp lý điềm tĩnh, rõ ràng, nói thẳng với người dùng.
+   IDEA: tờ thông tin in kèm hộp thuốc — mục đánh số, bảng gọn, không trang trí.
+   PICTURE: bảng "Ghidi lưu gì, ở đâu" ngay đầu trang.
+   COLOUR and TYPE: trắng, mực gần đen, xanh #0F766E của app cho tiêu đề và liên kết; Be Vietnam Pro.
+   LAYOUT: một cột 720px, mục lục cuộn ngang, bảng xếp dòng trên điện thoại. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1513);--ink:light-dark(#16181d,#e6ebe9);--muted:light-dark(#5b6270,#9aa5a1);--line:light-dark(#e2e5ea,#26312e);--brand:light-dark(#0f766e,#5fc6ba);--soft:light-dark(#eef7f6,#13221f);--mark:light-dark(#fef3c7,#3b2f0a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(24px,5vw,56px) max(5vw,16px) 64px}
+header{border-bottom:2px solid var(--brand);padding-bottom:20px;margin-bottom:8px}
+.brand{font-weight:700;color:var(--brand);font-size:20px;letter-spacing:-.01em}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.1;margin:8px 0 10px;text-wrap:balance}
+.meta{color:var(--muted);font-size:14px;margin:0}
+h2{font-size:21px;line-height:1.3;margin:40px 0 10px;color:var(--brand)}
+h3{font-size:17px;margin:22px 0 6px}
+p,li{max-width:68ch}
+ul{padding-inline-start:1.2em}li{margin:4px 0}
+a{color:var(--brand);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:3px}
+.lead{font-size:17px}
+.toc{display:flex;gap:8px;overflow-x:auto;padding:14px 0;margin:0 0 4px;border-bottom:1px solid var(--line);scrollbar-width:thin}
+.toc a{flex:none;font-size:14px;text-decoration:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink);min-height:36px;display:inline-flex;align-items:center}
+.toc a:hover{border-color:var(--brand);color:var(--brand)}
+@media(min-width:900px){.toc{position:sticky;top:0;background:var(--bg);z-index:1}}
+.summary{background:var(--soft);border-radius:12px;padding:18px 20px;margin:24px 0}
+.summary ul{margin:6px 0 0}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--muted);font-weight:600}
+td:first-child{font-weight:600;width:28%}
+.fill{background:var(--mark);padding:1px 6px;border-radius:4px;font-weight:600}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+html{scroll-padding-top:72px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start;width:auto}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--muted);font-weight:600;font-size:13px}.stack td:first-child{padding-inline-start:0;font-size:16px}.stack td:first-child::before{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">Ghidi</div>
+  <h1>Chính sách quyền riêng tư</h1>
+  <p class="meta">Phiên bản 2026-12-07 · Áp dụng cho app Ghidi trên Android, bản dùng thử (Beta 1)</p>
+</header>
+
+<nav class="toc" aria-label="Mục lục">
+  <a href="#tom-tat">Tóm tắt</a><a href="#du-lieu">Dữ liệu thu thập</a><a href="#muc-dich">Mục đích</a><a href="#noi-luu">Nơi lưu</a><a href="#ben-xu-ly">Bên xử lý</a><a href="#thoi-gian">Thời gian lưu</a><a href="#quyen">Quyền của bạn</a><a href="#xoa-tai-khoan">Xoá tài khoản</a><a href="#bao-mat">Bảo mật</a><a href="#lien-he">Liên hệ</a>
+</nav>
+
+<section id="tom-tat">
+  <div class="summary">
+    <p class="lead" style="margin:0"><strong>Ghidi giúp bạn ghi lịch trình và chi tiêu của chuyến đi.</strong> Dữ liệu bạn nhập là của bạn.</p>
+    <ul>
+      <li>Ghidi chỉ nhận <strong>tên và email</strong> từ tài khoản Google của bạn, không đăng gì lên tài khoản đó.</li>
+      <li>Không quảng cáo, <strong>không bán</strong> và không chia sẻ dữ liệu của bạn cho bên khác để quảng cáo.</li>
+      <li>Số liệu sử dụng ẩn danh chỉ gửi khi bạn đồng ý, tắt được bất cứ lúc nào trong Cài đặt.</li>
+      <li>Bạn tự <strong>xuất</strong> toàn bộ dữ liệu và tự <strong>xoá tài khoản</strong> ngay trong app.</li>
+    </ul>
+  </div>
+  <p>Trong văn bản này, “Ghidi”, “chúng tôi” là Nguyễn Minh Cường, bên quyết định mục đích và cách xử lý dữ liệu cá nhân trong app (bên kiểm soát dữ liệu). “Bạn” là người dùng app.</p>
+</section>
+
+<section id="du-lieu">
+  <h2>1. Dữ liệu Ghidi thu thập</h2>
+  <table class="stack">
+    <thead><tr><th>Loại</th><th>Gồm những gì</th><th>Lấy từ đâu</th></tr></thead>
+    <tbody>
+      <tr><td>Tài khoản</td><td>Tên hiển thị, email, mã tài khoản Google, cách đăng nhập, ngày tạo tài khoản. Google cũng gửi kèm đường dẫn ảnh đại diện; Ghidi không dùng. Ghidi không bao giờ nhận mật khẩu Google của bạn.</td><td>Google, khi bạn chọn “Tiếp tục với Google”</td></tr>
+      <tr><td>Lựa chọn đồng ý</td><td>Thời điểm và phiên bản chính sách bạn đồng ý; bạn có đồng ý gửi số liệu sử dụng hay không và lúc đổi lựa chọn.</td><td>Bạn, ở màn đồng ý và Cài đặt</td></tr>
+      <tr><td>Nội dung chuyến đi</td><td>Tên chuyến, ngày đi, ngày về, dự tính chi tiêu, trạng thái chuyến, giờ nhắc cuối ngày; tên người đi cùng do bạn gõ; lịch trình dự kiến và hoạt động thực tế; khoản chi (số tiền, loại, ngày, ai trả, chi chung hay riêng, ghi chú, chuyển tiền giữa hai người); “một điều muốn nhớ” mỗi ngày.</td><td>Bạn nhập trong app</td></tr>
+      <tr><td>Kỹ thuật</td><td>Một mã máy ngẫu nhiên do app tự tạo để đồng bộ giữa các máy; thời điểm thay đổi; phiên bản app; hệ điều hành (Android). Máy chủ ghi địa chỉ IP trong nhật ký truy cập và khi bạn yêu cầu xoá tài khoản.</td><td>App và máy chủ, tự động</td></tr>
+      <tr><td>Số liệu sử dụng (tuỳ chọn)</td><td>Các sự kiện như mở màn tạo chuyến, tạo chuyến, chuyến đổi trạng thái, mở và lưu khoản chi, sửa hoặc xoá khoản chi, nhắc cuối ngày được gửi và được trả lời, mở tổng kết chi phí, xuất dữ liệu, cho phép thông báo hay không. Mỗi sự kiện kèm thời điểm, mã chuyến, phiên bản app. <strong>Không gồm số tiền, nội dung bạn gõ, tên hay email.</strong></td><td>App, chỉ khi bạn đồng ý</td></tr>
+    </tbody>
+  </table>
+  <p>Ghidi <strong>không</strong> thu thập: vị trí, danh bạ, ảnh, micro, camera, số điện thoại, thông tin thanh toán, danh sách app khác trên máy. Bản Beta 1 chưa có ảnh và chưa có tính năng chia sẻ chuyến cho người khác.</p>
+  <p>Nhắc cuối ngày được hẹn ngay trên máy bạn, không đi qua máy chủ.</p>
+</section>
+
+<section id="muc-dich">
+  <h2>2. Ghidi dùng dữ liệu để làm gì</h2>
+  <ul>
+    <li><strong>Chạy app cho bạn:</strong> lưu chuyến, lịch trình, khoản chi; tính tổng chi; nhắc ghi chi cuối ngày.</li>
+    <li><strong>Đồng bộ và sao lưu:</strong> giữ dữ liệu khi bạn đổi máy, cài lại app, hoặc dùng app khi mất mạng rồi gửi lên sau.</li>
+    <li><strong>Cải thiện app</strong> (chỉ khi bạn đồng ý gửi số liệu sử dụng): biết tính năng nào được dùng, chỗ nào người dùng bỏ dở.</li>
+    <li><strong>An toàn và tuân thủ pháp luật:</strong> phát hiện truy cập bất thường, ghi nhật ký kiểm toán, thực hiện yêu cầu xoá dữ liệu.</li>
+  </ul>
+  <p>Ghidi xử lý dữ liệu cá nhân dựa trên <strong>sự đồng ý của bạn</strong> theo pháp luật Việt Nam về bảo vệ dữ liệu cá nhân. Đồng ý xử lý dữ liệu là bắt buộc để dùng app; đồng ý gửi số liệu sử dụng là tuỳ chọn. Nếu chính sách thay đổi, app sẽ hỏi bạn đồng ý lại ở lần mở kế tiếp.</p>
+</section>
+
+<section id="noi-luu">
+  <h2>3. Dữ liệu được lưu ở đâu</h2>
+  <ul>
+    <li><strong>Trên máy bạn:</strong> trong vùng lưu riêng của app, để dùng được khi mất mạng.</li>
+    <li><strong>Trên máy chủ:</strong> dịch vụ Supabase, đặt tại <strong>Singapore</strong> (hạ tầng Amazon Web Services, vùng ap-southeast-1). Vì máy chủ ở ngoài Việt Nam, việc lưu dữ liệu này là chuyển dữ liệu cá nhân ra nước ngoài; khi đồng ý với chính sách, bạn đồng ý với việc này.</li>
+  </ul>
+</section>
+
+<section id="ben-xu-ly">
+  <h2>4. Bên nào xử lý dữ liệu cùng Ghidi</h2>
+  <table class="stack">
+    <thead><tr><th>Bên</th><th>Làm gì</th><th>Nhận dữ liệu nào</th></tr></thead>
+    <tbody>
+      <tr><td>Supabase Inc.</td><td>Cơ sở dữ liệu, đăng nhập, lưu trữ máy chủ</td><td>Mọi dữ liệu ở mục 1 được gửi lên máy chủ</td></tr>
+      <tr><td>Amazon Web Services</td><td>Hạ tầng máy chủ mà Supabase dùng</td><td>Như trên (đã mã hoá khi truyền)</td></tr>
+      <tr><td>Google LLC</td><td>Đăng nhập bằng tài khoản Google</td><td>Google biết bạn đã đăng nhập vào Ghidi</td></tr>
+    </tbody>
+  </table>
+  <p>Ghidi không đưa dữ liệu của bạn cho bên nào khác, trừ khi cơ quan nhà nước có thẩm quyền yêu cầu theo quy định của pháp luật.</p>
+</section>
+
+<section id="thoi-gian">
+  <h2>5. Giữ dữ liệu bao lâu</h2>
+  <ul>
+    <li>Dữ liệu tài khoản và chuyến đi được giữ <strong>cho tới khi bạn xoá</strong> (xoá chuyến, xoá khoản chi hoặc xoá tài khoản). Khoản chi đã xoá nằm trong thùng rác của chuyến để bạn hoàn tác.</li>
+    <li>Khi bạn xoá tài khoản: dữ liệu bị xoá khỏi cơ sở dữ liệu ngay, khỏi bản sao lưu sau tối đa 7 ngày; tổng cộng <strong>không quá 20 ngày</strong> và không khôi phục được.</li>
+    <li>Sau khi xoá tài khoản, Ghidi chỉ giữ:
+      <ul>
+        <li>số liệu sử dụng đã thay mã người dùng bằng một mã ngẫu nhiên, không còn gắn với bạn;</li>
+        <li>nhật ký kiểm toán tối thiểu 12 tháng, chỉ gồm mã đã băm (không đọc ngược ra bạn), thời điểm, địa chỉ IP và số chuyến, số khoản đã xoá;</li>
+        <li>hồ sơ sự cố tối thiểu 5 năm, chỉ khi tài khoản liên quan tới một sự cố lộ dữ liệu, theo yêu cầu của pháp luật.</li>
+      </ul>
+    </li>
+  </ul>
+</section>
+
+<section id="quyen">
+  <h2>6. Quyền của bạn</h2>
+  <table class="stack">
+    <thead><tr><th>Bạn muốn</th><th>Cách làm</th></tr></thead>
+    <tbody>
+      <tr><td>Xem, lấy bản sao dữ liệu</td><td>Cài đặt → Xuất dữ liệu: tạo tệp ZIP gồm các chuyến (JSON) và khoản chi (CSV mở bằng Excel). Tệp tạo ngay trên máy, không đi qua máy chủ.</td></tr>
+      <tr><td>Sửa dữ liệu</td><td>Sửa trực tiếp chuyến, lịch trình, khoản chi trong app.</td></tr>
+      <tr><td>Rút lại đồng ý số liệu sử dụng</td><td>Cài đặt → tắt “Gửi số liệu sử dụng ẩn danh”. Từ lúc đó không gửi gì thêm.</td></tr>
+      <tr><td>Rút lại đồng ý xử lý dữ liệu, xoá dữ liệu</td><td>Xoá tài khoản (mục 7).</td></tr>
+      <tr><td>Hỏi, khiếu nại</td><td>Gửi email tới địa chỉ ở mục 9. Bạn cũng có quyền khiếu nại tới cơ quan chuyên trách bảo vệ dữ liệu cá nhân (Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao, Bộ Công an).</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="xoa-tai-khoan">
+  <h2>7. Xoá tài khoản</h2>
+  <h3>Trong app</h3>
+  <p>Cài đặt → <strong>Xoá tài khoản</strong> → đọc các điều sẽ xảy ra → “Tiếp tục xoá” → đăng nhập lại đúng tài khoản Google đang dùng để xác nhận. Máy chủ xoá ngay; app xoá luôn dữ liệu trên máy đó. Các máy khác đăng nhập cùng tài khoản sẽ tự xoá dữ liệu khi mở app có mạng.</p>
+  <h3>Khi không còn cài app</h3>
+  <p>Gửi email tới <a href="mailto:ghidi.hotro@gmail.com">ghidi.hotro@gmail.com</a> <strong>từ chính địa chỉ email của tài khoản Ghidi</strong>, tiêu đề “Xoá tài khoản Ghidi”. Ghidi phản hồi trong 2 ngày làm việc và xoá dữ liệu trong không quá 20 ngày, như mục 5.</p>
+  <p>Dữ liệu bị xoá: tài khoản, mọi chuyến, người đi cùng, lịch trình, khoản chi, “một điều muốn nhớ”, cài đặt nhắc. Dữ liệu được giữ lại: xem mục 5.</p>
+</section>
+
+<section id="bao-mat">
+  <h2>8. Bảo mật</h2>
+  <ul>
+    <li>Dữ liệu truyền giữa app và máy chủ luôn được mã hoá (HTTPS).</li>
+    <li>Máy chủ phân quyền theo từng dòng dữ liệu: mỗi tài khoản chỉ đọc và sửa được chuyến của chính mình.</li>
+    <li>App chỉ giữ khoá truy cập công khai của máy chủ; các khoá quản trị không bao giờ nằm trong app.</li>
+    <li>Dữ liệu trên máy nằm trong vùng riêng của app. Hãy đặt khoá màn hình cho điện thoại để người khác không mở được app.</li>
+  </ul>
+  <p>Ghidi dành cho người từ 16 tuổi trở lên.</p>
+</section>
+
+<section id="lien-he">
+  <h2>9. Liên hệ</h2>
+  <p>Bên chịu trách nhiệm: Nguyễn Minh Cường<br>Email: <a href="mailto:ghidi.hotro@gmail.com">ghidi.hotro@gmail.com</a></p>
+  <p>Ghidi sẽ cập nhật trang này khi app thay đổi cách xử lý dữ liệu, ghi phiên bản mới ở đầu trang và hỏi bạn đồng ý lại trong app.</p>
+</section>
+
+<footer>Phiên bản 2026-12-07. Bản này viết cho đợt dùng thử Beta 1 trên Android.</footer>
+</div>
+</body>
+</html>
