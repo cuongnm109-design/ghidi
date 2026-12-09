@@ -52,7 +52,7 @@ html{scroll-padding-top:72px}
 <header>
   <div class="brand">Ghidi</div>
   <h1>Chính sách quyền riêng tư</h1>
-  <p class="meta">Phiên bản 2026-12-07 · Áp dụng cho app Ghidi trên Android, bản dùng thử (Beta 1)</p>
+  <p class="meta">Phiên bản 2026-12-09 · Áp dụng cho app Ghidi trên Android, bản dùng thử (Beta 1)</p>
 </header>
 
 <nav class="toc" aria-label="Mục lục">
@@ -66,6 +66,7 @@ html{scroll-padding-top:72px}
       <li>Ghidi chỉ nhận <strong>tên và email</strong> từ tài khoản Google của bạn, không đăng gì lên tài khoản đó.</li>
       <li>Không quảng cáo, <strong>không bán</strong> và không chia sẻ dữ liệu của bạn cho bên khác để quảng cáo.</li>
       <li>Số liệu sử dụng ẩn danh chỉ gửi khi bạn đồng ý, tắt được bất cứ lúc nào trong Cài đặt.</li>
+      <li>Khi app gặp lỗi hoặc tự đóng, app gửi một <strong>báo lỗi kỹ thuật</strong> (không kèm tên, email hay nội dung bạn nhập) để Ghidi sửa lỗi.</li>
       <li>Bạn tự <strong>xuất</strong> toàn bộ dữ liệu và tự <strong>xoá tài khoản</strong> ngay trong app.</li>
     </ul>
   </div>
@@ -82,6 +83,7 @@ html{scroll-padding-top:72px}
       <tr><td>Nội dung chuyến đi</td><td>Tên chuyến, ngày đi, ngày về, dự tính chi tiêu, trạng thái chuyến, giờ nhắc cuối ngày; tên người đi cùng do bạn gõ; lịch trình dự kiến và hoạt động thực tế; khoản chi (số tiền, loại, ngày, ai trả, chi chung hay riêng, ghi chú, chuyển tiền giữa hai người); “một điều muốn nhớ” mỗi ngày.</td><td>Bạn nhập trong app</td></tr>
       <tr><td>Kỹ thuật</td><td>Một mã máy ngẫu nhiên do app tự tạo để đồng bộ giữa các máy; thời điểm thay đổi; phiên bản app; hệ điều hành (Android). Máy chủ ghi địa chỉ IP trong nhật ký truy cập và khi bạn yêu cầu xoá tài khoản.</td><td>App và máy chủ, tự động</td></tr>
       <tr><td>Số liệu sử dụng (tuỳ chọn)</td><td>Các sự kiện như mở màn tạo chuyến, tạo chuyến, chuyến đổi trạng thái, mở và lưu khoản chi, sửa hoặc xoá khoản chi, nhắc cuối ngày được gửi và được trả lời, mở tổng kết chi phí, xuất dữ liệu, cho phép thông báo hay không. Mỗi sự kiện kèm thời điểm, mã chuyến, phiên bản app. <strong>Không gồm số tiền, nội dung bạn gõ, tên hay email.</strong></td><td>App, chỉ khi bạn đồng ý</td></tr>
+      <tr><td>Báo lỗi</td><td>Khi app gặp lỗi hoặc tự đóng: loại lỗi và vị trí lỗi trong mã của app, màn hình đang mở và vài màn hình trước đó, phiên bản app, loại máy, phiên bản Android, thời điểm; số lần mở app có bị lỗi hay không. <strong>Không gồm tên, email, mã tài khoản, số tiền, nội dung bạn gõ, ảnh chụp màn hình; địa chỉ IP không được lưu.</strong></td><td>App, tự động (chỉ bản cài từ Google Play)</td></tr>
     </tbody>
   </table>
   <p>Ghidi <strong>không</strong> thu thập: vị trí, danh bạ, ảnh, micro, camera, số điện thoại, thông tin thanh toán, danh sách app khác trên máy. Bản Beta 1 chưa có ảnh và chưa có tính năng chia sẻ chuyến cho người khác.</p>
@@ -93,6 +95,7 @@ html{scroll-padding-top:72px}
   <ul>
     <li><strong>Chạy app cho bạn:</strong> lưu chuyến, lịch trình, khoản chi; tính tổng chi; nhắc ghi chi cuối ngày.</li>
     <li><strong>Đồng bộ và sao lưu:</strong> giữ dữ liệu khi bạn đổi máy, cài lại app, hoặc dùng app khi mất mạng rồi gửi lên sau.</li>
+    <li><strong>Sửa lỗi:</strong> biết app bị lỗi ở đâu, trên loại máy nào, để sửa và giữ app ổn định.</li>
     <li><strong>Cải thiện app</strong> (chỉ khi bạn đồng ý gửi số liệu sử dụng): biết tính năng nào được dùng, chỗ nào người dùng bỏ dở.</li>
     <li><strong>An toàn và tuân thủ pháp luật:</strong> phát hiện truy cập bất thường, ghi nhật ký kiểm toán, thực hiện yêu cầu xoá dữ liệu.</li>
   </ul>
@@ -104,6 +107,7 @@ html{scroll-padding-top:72px}
   <ul>
     <li><strong>Trên máy bạn:</strong> trong vùng lưu riêng của app, để dùng được khi mất mạng.</li>
     <li><strong>Trên máy chủ:</strong> dịch vụ Supabase, đặt tại <strong>Singapore</strong> (hạ tầng Amazon Web Services, vùng ap-southeast-1). Vì máy chủ ở ngoài Việt Nam, việc lưu dữ liệu này là chuyển dữ liệu cá nhân ra nước ngoài; khi đồng ý với chính sách, bạn đồng ý với việc này.</li>
+    <li><strong>Báo lỗi:</strong> dịch vụ Sentry, lưu tại <strong>Liên minh châu Âu</strong> (Đức). Đây cũng là chuyển dữ liệu ra nước ngoài, nằm trong sự đồng ý của bạn với chính sách.</li>
   </ul>
 </section>
 
@@ -115,6 +119,7 @@ html{scroll-padding-top:72px}
       <tr><td>Supabase Inc.</td><td>Cơ sở dữ liệu, đăng nhập, lưu trữ máy chủ</td><td>Mọi dữ liệu ở mục 1 được gửi lên máy chủ</td></tr>
       <tr><td>Amazon Web Services</td><td>Hạ tầng máy chủ mà Supabase dùng</td><td>Như trên (đã mã hoá khi truyền)</td></tr>
       <tr><td>Google LLC</td><td>Đăng nhập bằng tài khoản Google</td><td>Google biết bạn đã đăng nhập vào Ghidi</td></tr>
+      <tr><td>Functional Software, Inc. (Sentry)</td><td>Nhận và lưu báo lỗi của app</td><td>Chỉ dữ liệu “Báo lỗi” ở mục 1</td></tr>
     </tbody>
   </table>
   <p>Ghidi không đưa dữ liệu của bạn cho bên nào khác, trừ khi cơ quan nhà nước có thẩm quyền yêu cầu theo quy định của pháp luật.</p>
@@ -129,6 +134,7 @@ html{scroll-padding-top:72px}
       <ul>
         <li>số liệu sử dụng đã thay mã người dùng bằng một mã ngẫu nhiên, không còn gắn với bạn;</li>
         <li>nhật ký kiểm toán tối thiểu 12 tháng, chỉ gồm mã đã băm (không đọc ngược ra bạn), thời điểm, địa chỉ IP và số chuyến, số khoản đã xoá;</li>
+        <li>báo lỗi tự xoá sau khoảng 30 ngày; báo lỗi không gắn với tài khoản nên không xoá theo tài khoản được;</li>
         <li>hồ sơ sự cố tối thiểu 5 năm, chỉ khi tài khoản liên quan tới một sự cố lộ dữ liệu, theo yêu cầu của pháp luật.</li>
       </ul>
     </li>
@@ -175,7 +181,7 @@ html{scroll-padding-top:72px}
   <p>Ghidi sẽ cập nhật trang này khi app thay đổi cách xử lý dữ liệu, ghi phiên bản mới ở đầu trang và hỏi bạn đồng ý lại trong app.</p>
 </section>
 
-<footer>Phiên bản 2026-12-07. Bản này viết cho đợt dùng thử Beta 1 trên Android.</footer>
+<footer>Phiên bản 2026-12-09. Bản này viết cho đợt dùng thử Beta 1 trên Android.</footer>
 </div>
 </body>
 </html>
