@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xoá tài khoản và dữ liệu · Ghidi</title>
+<meta name="description" content="Cách xoá tài khoản Ghidi và dữ liệu đi kèm: trong app hoặc gửi yêu cầu qua email khi không còn cài app.">
+<meta name="robots" content="index">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Trang xoá tài khoản cho Google Play (Data safety → đường dẫn xoá tài khoản, SQ-26).
+   Cùng kiểu chữ, màu với trang chính sách; nội dung khớp mục 5 và 7 của chính sách phiên bản 2026-12-09. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1220);--ink:light-dark(#16181d,#e6e9f2);--muted:light-dark(#5b6270,#9aa1b5);--line:light-dark(#e2e5ea,#262d40);--brand:light-dark(#2546d6,#9db0ff);--soft:light-dark(#eef1fd,#141b33);--mark:light-dark(#fef3c7,#3b2f0a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(24px,5vw,56px) max(5vw,16px) 64px}
+header{border-bottom:2px solid var(--brand);padding-bottom:20px;margin-bottom:8px}
+.brand{font-weight:700;color:var(--brand);font-size:20px;letter-spacing:-.01em}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.1;margin:8px 0 10px;text-wrap:balance}
+.meta{color:var(--muted);font-size:14px;margin:0}
+h2{font-size:21px;line-height:1.3;margin:40px 0 10px;color:var(--brand)}
+h3{font-size:17px;margin:22px 0 6px}
+p,li{max-width:68ch}
+ul{padding-inline-start:1.2em}li{margin:4px 0}
+a{color:var(--brand);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:3px}
+.lead{font-size:17px}
+.toc{display:flex;gap:8px;overflow-x:auto;padding:14px 0;margin:0 0 4px;border-bottom:1px solid var(--line);scrollbar-width:thin}
+.toc a{flex:none;font-size:14px;text-decoration:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink);min-height:36px;display:inline-flex;align-items:center}
+.toc a:hover{border-color:var(--brand);color:var(--brand)}
+@media(min-width:900px){.toc{position:sticky;top:0;background:var(--bg);z-index:1}}
+.summary{background:var(--soft);border-radius:12px;padding:18px 20px;margin:24px 0}
+.summary ul{margin:6px 0 0}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--muted);font-weight:600}
+td:first-child{font-weight:600;width:28%}
+.fill{background:var(--mark);padding:1px 6px;border-radius:4px;font-weight:600}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+html{scroll-padding-top:72px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start;width:auto}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--muted);font-weight:600;font-size:13px}.stack td:first-child{padding-inline-start:0;font-size:16px}.stack td:first-child::before{display:none}}
+ol.steps{padding-inline-start:1.4em}ol.steps li{margin:8px 0}
+.cta{display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;border-radius:12px;background:var(--brand);color:light-dark(#fff,#0d1220);font-weight:600;text-decoration:none;margin:8px 0}
+.cta:hover{filter:brightness(1.08)}
+.note{color:var(--muted);font-size:15px}
+.en{border-top:1px solid var(--line);margin-top:48px;padding-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">Ghidi</div>
+  <h1>Xoá tài khoản và dữ liệu</h1>
+  <p class="meta">App Ghidi trên Android · Nhà phát triển: Nguyễn Minh Cường</p>
+</header>
+
+<section id="trong-app">
+  <h2>Cách 1. Xoá ngay trong app</h2>
+  <ol class="steps">
+    <li>Mở Ghidi, chạm <strong>⋯</strong> ở góc trên màn Chuyến đi → <strong>Cài đặt</strong>.</li>
+    <li>Chạm <strong>Xoá tài khoản</strong> (dòng đỏ cuối màn) và đọc các điều sẽ xảy ra. Muốn giữ bản sao thì chọn “Xuất dữ liệu trước”.</li>
+    <li>Chạm <strong>Tiếp tục xoá</strong> rồi chọn đúng tài khoản Google đang dùng để xác nhận.</li>
+  </ol>
+  <p>Máy chủ xoá ngay, app xoá luôn dữ liệu trên điện thoại đó. Máy khác đăng nhập cùng tài khoản sẽ tự xoá dữ liệu khi mở app có mạng. Cần có mạng khi xoá.</p>
+</section>
+
+<section id="email">
+  <h2>Cách 2. Gửi yêu cầu khi không còn cài app</h2>
+  <p>Gửi email tới <a href="mailto:ghidi.hotro@gmail.com">ghidi.hotro@gmail.com</a> <strong>từ chính địa chỉ Gmail bạn dùng để đăng nhập Ghidi</strong>, tiêu đề “Xoá tài khoản Ghidi”. Thư từ địa chỉ khác thì Ghidi không xác minh được là bạn nên chưa xoá.</p>
+  <a class="cta" href="mailto:ghidi.hotro@gmail.com?subject=Xo%C3%A1%20t%C3%A0i%20kho%E1%BA%A3n%20Ghidi&amp;body=T%C3%B4i%20mu%E1%BB%91n%20xo%C3%A1%20t%C3%A0i%20kho%E1%BA%A3n%20Ghidi%20g%E1%BA%AFn%20v%E1%BB%9Bi%20%C4%91%E1%BB%8Ba%20ch%E1%BB%89%20email%20t%C3%B4i%20%C4%91ang%20d%C3%B9ng%20%C4%91%E1%BB%83%20g%E1%BB%ADi%20th%C6%B0%20n%C3%A0y.%0A%0A%28Kh%C3%B4ng%20c%E1%BA%A7n%20ghi%20th%C3%AAm%20th%C3%B4ng%20tin%20n%C3%A0o%20kh%C3%A1c.%29">Soạn email yêu cầu xoá</a>
+  <p class="note">Nút này mở ứng dụng email với sẵn người nhận, tiêu đề và nội dung. Không cần gửi mật khẩu hay giấy tờ.</p>
+  <p>Ghidi trả lời trong <strong>2 ngày làm việc</strong> và xoá dữ liệu trong <strong>không quá 20 ngày</strong> kể từ khi nhận thư.</p>
+</section>
+
+<section id="du-lieu">
+  <h2>Dữ liệu bị xoá và dữ liệu được giữ</h2>
+  <table class="stack">
+    <thead><tr><th>Dữ liệu</th><th>Khi xoá tài khoản</th></tr></thead>
+    <tbody>
+      <tr><td>Tài khoản</td><td>Xoá: tên hiển thị, email, mã tài khoản Google, lần đồng ý chính sách, lựa chọn số liệu sử dụng.</td></tr>
+      <tr><td>Chuyến đi</td><td>Xoá: mọi chuyến (kể cả chuyến trong thùng rác), người đi cùng, lịch trình, khoản chi, “một điều muốn nhớ”, cài đặt nhắc.</td></tr>
+      <tr><td>Bản sao lưu</td><td>Xoá khỏi cơ sở dữ liệu ngay; khỏi bản sao lưu của máy chủ sau tối đa 7 ngày. Không khôi phục được.</td></tr>
+      <tr><td>Số liệu sử dụng</td><td>Giữ, nhưng mã người dùng được thay bằng một mã ngẫu nhiên nên không còn gắn với bạn. Không có số tiền, nội dung gõ hay tên.</td></tr>
+      <tr><td>Nhật ký xoá</td><td>Giữ tối thiểu 12 tháng để chứng minh đã xoá: mã đã băm (không đọc ngược ra bạn), thời điểm, địa chỉ IP, số chuyến và số khoản đã xoá.</td></tr>
+      <tr><td>Báo lỗi</td><td>Tự xoá sau khoảng 30 ngày. Báo lỗi không gắn với tài khoản nên không xoá theo tài khoản được.</td></tr>
+    </tbody>
+  </table>
+  <p>Chỉ muốn xoá một phần dữ liệu mà vẫn giữ tài khoản: xoá từng chuyến hoặc từng khoản chi ngay trong app. Chi tiết đầy đủ ở <a href="../privacy/#thoi-gian">Chính sách quyền riêng tư</a>.</p>
+</section>
+
+<section id="english" class="en" lang="en">
+  <h2>Delete your Ghidi account (English)</h2>
+  <p><strong>In the app:</strong> Trips screen → ⋯ → Settings → Delete account → Continue → confirm with the same Google account. Deletion happens immediately and needs an internet connection.</p>
+  <p><strong>Without the app:</strong> email <a href="mailto:ghidi.hotro@gmail.com">ghidi.hotro@gmail.com</a> from the Gmail address you sign in with, subject “Delete Ghidi account”. We reply within 2 business days and delete your data within 20 days.</p>
+  <p><strong>Deleted:</strong> your account, all trips, companions, itineraries, expenses and notes; removed from backups within 7 days. <strong>Kept:</strong> usage statistics re-keyed to a random ID, a deletion audit log (hashed ID, time, IP, counts) for at least 12 months, and crash reports, which expire after about 30 days.</p>
+</section>
+
+<footer>Ghidi · <a href="../privacy/">Chính sách quyền riêng tư</a> · <a href="mailto:ghidi.hotro@gmail.com">ghidi.hotro@gmail.com</a></footer>
+</div>
+</body>
+</html>
